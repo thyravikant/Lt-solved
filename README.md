@@ -18,6 +18,7 @@ codes of the problems i tried in leetcode
 | [0053-maximum-subarray](https://github.com/thyravikant/leetcode-solns/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/thyravikant/leetcode-solns/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/thyravikant/leetcode-solns/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/thyravikant/leetcode-solns/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/thyravikant/leetcode-solns/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thyravikant/leetcode-solns/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/thyravikant/leetcode-solns/tree/master/0128-longest-consecutive-sequence) |
@@ -70,6 +71,7 @@ codes of the problems i tried in leetcode
 | [0015-3sum](https://github.com/thyravikant/leetcode-solns/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thyravikant/leetcode-solns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/thyravikant/leetcode-solns/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/thyravikant/leetcode-solns/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/thyravikant/leetcode-solns/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thyravikant/leetcode-solns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/thyravikant/leetcode-solns/tree/master/0283-move-zeroes) |
@@ -136,6 +138,7 @@ codes of the problems i tried in leetcode
 | ------- |
 | [0015-3sum](https://github.com/thyravikant/leetcode-solns/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/thyravikant/leetcode-solns/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/thyravikant/leetcode-solns/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/thyravikant/leetcode-solns/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/thyravikant/leetcode-solns/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/thyravikant/leetcode-solns/tree/master/0347-top-k-frequent-elements) |
@@ -215,4 +218,12 @@ codes of the problems i tried in leetcode
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/thyravikant/leetcode-solns/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thyravikant/leetcode-solns/tree/master/0104-maximum-depth-of-binary-tree) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/thyravikant/leetcode-solns/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/thyravikant/leetcode-solns/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
