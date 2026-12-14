@@ -1,17 +1,18 @@
 class Solution {
 public:
-    int lengthOfLongestSubstring(string s) {//sliding window
-        unordered_set<char> seen;
-        int l,ans=0;
-        for(int r=0;r<s.size();r++){
-            while(seen.find(s[r])!=seen.end()){
-                seen.erase(s[l]);
-                l++;
+    int lengthOfLongestSubstring(string s) {
+        int len=0;
+        int maxlen=0;
+        for(int i=0;i<s.size();i++){
+            vector<int>hash(256,0);
+            for(int j=i;j<s.size();j++){
+                if(hash[s[j]]==1)
+                break;
+                hash[s[j]]=1;
+                len=j-i+1;
+                maxlen=max(maxlen,len);
             }
-            seen.insert(s[r]);
-            ans=max(ans,r-l+1);
         }
-        return ans;
-
+        return maxlen;
     }
 };
